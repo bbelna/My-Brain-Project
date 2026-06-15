@@ -1,0 +1,12 @@
+===== SEG RUN START Sat Jun 13 05:30:41 AM EDT 2026 =====
+[setup] creating venv_fs
+[setup] installing torch (CPU) + deps
+[setup] cloning FastSurfer
+Cloning into '/home/bbelna/Git/My-Brain-Project/FastSurfer'...
+[run] launching FastSurfer seg_only Sat Jun 13 05:50:06 AM EDT 2026
+[INFO: run_prediction.py:  608]: Checking or downloading default checkpoints ...
+[INFO: checkpoint.py:  368]: Downloading checkpoint aparc_vinn_axial_v2.0.0.pkl from https://b2share.fz-juelich.de/api/files/a423a576-220d-47b0-9e0c-b5b32d45fc59
+Terminated
+[run] segmentation FAILED rc=143 Sat Jun 13 05:50:29 AM EDT 2026
+===== SEG RUN END Sat Jun 13 05:50:29 AM EDT 2026 =====
+DONE_SENTINEL

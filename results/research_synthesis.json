@@ -1,0 +1,391 @@
+{
+  "norms": [
+    {
+      "region": "Hippocampus (left)",
+      "mean": "4,115",
+      "sd": "383 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw volume; model-predicted for 20yo male, GE, 1.5T, at population-mean eTIV (1,521,907 mm^3); enter subject's own eTIV for individualized expectation. RMSE used as residual SD for z = (observed - predicted)/RMSE.",
+      "population": "Model-predicted expected value for a 20yo male, GE 1.5T (Potvin normative cohort n=2,790 healthy adults 18-94)",
+      "source": "Potvin et al. 2016, NeuroImage 137:9-20 / Data in Brief 9:732-736 (PMC5094268), Table 3 coefficients",
+      "confidence": "high"
+    },
+    {
+      "region": "Hippocampus (right)",
+      "mean": "4,118",
+      "sd": "379 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw volume; model-predicted for 20yo male, GE, 1.5T, at population-mean eTIV. RMSE = residual SD.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Amygdala (left)",
+      "mean": "1,551",
+      "sd": "192 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV; arithmetic independently reproduced from Table 3 (predicted 1551.2, RMSE 192.38).",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Amygdala (right)",
+      "mean": "1,638",
+      "sd": "214 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV; RMSE 214.11 confirmed in Table 3.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Caudate (left)",
+      "mean": "3,900",
+      "sd": "427 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV; RMSE 427.36 confirmed.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Caudate (right)",
+      "mean": "3,966",
+      "sd": "469 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV; RMSE 469.42 confirmed.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Putamen (left)",
+      "mean": "6,278",
+      "sd": "664 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV. Note model shows L>R putamen.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Putamen (right)",
+      "mean": "6,027",
+      "sd": "605 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Pallidum (left)",
+      "mean": "1,741",
+      "sd": "233 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV; reproduced from Table 3. Note Potvin model predicts L<R pallidum (opposite to commonly reported L>R) \u2014 do not lean on pallidum asymmetry.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Pallidum (right)",
+      "mean": "1,756",
+      "sd": "200 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV; reproduced from Table 3.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Thalamus (left)",
+      "mean": "7,974",
+      "sd": "766 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV. CAUTION: thalamus is the structure MOST inflated by gadolinium (left +17.4%) \u2014 treat post-contrast thalamic volume as unreliable.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3; contrast caveat Pareto et al. 2022 (PMC9038813)",
+      "confidence": "high"
+    },
+    {
+      "region": "Thalamus (right)",
+      "mean": "7,498",
+      "sd": "581 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV. CAUTION: gadolinium inflates right thalamus ~+12.5%.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3; contrast caveat Pareto et al. 2022 (PMC9038813)",
+      "confidence": "high"
+    },
+    {
+      "region": "Nucleus accumbens (left)",
+      "mean": "673",
+      "sd": "129 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV. Accumbens is among the least reliable aseg structures \u2014 interpret cautiously.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Nucleus accumbens (right)",
+      "mean": "652",
+      "sd": "114 (RMSE)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw; model-predicted 20yo male GE 1.5T at mean eTIV.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3",
+      "confidence": "high"
+    },
+    {
+      "region": "Lateral ventricle (left)",
+      "mean": "~6,366 (band ~4,100-9,885)",
+      "sd": "log10 model, RMSE_log10 ~0.19 (positively skewed)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw, log10-transformed model; model-predicted 20yo male GE 1.5T at mean eTIV. Use the asymmetric percentile band, NOT symmetric +/-SD. Ventricles are near lifespan low at age 20.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3 (log10 model)",
+      "confidence": "medium"
+    },
+    {
+      "region": "Lateral ventricle (right)",
+      "mean": "~4,912 (band ~3,150-7,650)",
+      "sd": "log10 model, RMSE_log10 ~0.19 (positively skewed)",
+      "units": "mm^3",
+      "normalization": "FreeSurfer 5.3 aseg raw, log10-transformed model; use asymmetric percentile band.",
+      "population": "Model-predicted, 20yo male, GE 1.5T (Potvin cohort)",
+      "source": "Potvin et al. 2016 (PMC5094268), Table 3 (log10 model)",
+      "confidence": "medium"
+    },
+    {
+      "region": "Total brain volume (GM+WM, excl. CSF)",
+      "mean": "~1,250-1,300 (point ~1,185 in cited meta-analysis but ~1 SD low)",
+      "sd": "~107 (cm^3; from synthetic-MRI cohort age 20-29)",
+      "units": "cm^3",
+      "normalization": "Mixed/pooled across pipelines; the PMC7910325 value (~1,185) is ICV-normalized (NOT raw, per verifier). Better absolute young-adult anchor: brain parenchymal volume 1,294 +/- 107 mL (males 20-29). Always ICV-correct and use a pipeline-matched normative model rather than a fixed cm^3 cutoff.",
+      "population": "Healthy young-adult male (~20)",
+      "source": "PMC7910325 (Neurobiol Aging meta-analysis, 9,473 adults); absolute anchor PMC11226539 (synthetic-MRI, ages 20-29); lifespan context Bethlehem et al. 2022 Nature (s41586-022-04554-y)",
+      "confidence": "medium"
+    },
+    {
+      "region": "Total gray matter",
+      "mean": "~749 (ICV-normalized point estimate)",
+      "sd": "wide; pooled (no clean single-subject SD)",
+      "units": "cm^3",
+      "normalization": "ICV-NORMALIZED, NOT raw (verified correction to original source label). Compare a subject's GM only after equivalent ICV-normalization with a matched pipeline/tissue definition; GM is past its peak (~5.9 yr) and slowly declining at 20.",
+      "population": "Healthy adults modeled at age 20, male",
+      "source": "PMC7910325 (9,473-adult meta-analysis), Table 3; lifespan position Bethlehem et al. 2022 Nature",
+      "confidence": "medium"
+    },
+    {
+      "region": "Total white matter (cerebral)",
+      "mean": "~509 (ICV-normalized; combined/cross-sex aggregate per verifier)",
+      "sd": "wide; pooled (no clean single-subject SD)",
+      "units": "cm^3",
+      "normalization": "ICV-NORMALIZED, NOT raw (verified). The ~509 figure is the cross-sex AGGREGATE 'Average WMV at age 20', not male-specific. Raw absolute young-adult male total cerebral WM is typically ~480-560 mL. WM is STILL RISING at age 20 (peak ~28.7 yr).",
+      "population": "Healthy adults modeled at age 20",
+      "source": "PMC7910325 (9,473-adult meta-analysis); WM peak age Bethlehem et al. 2022 Nature",
+      "confidence": "medium"
+    },
+    {
+      "region": "eTIV / ICV (intracranial volume)",
+      "mean": "~1,533 (range across cohorts ~1,530-1,615)",
+      "sd": "~120-160 (cm^3; CoV ~8-10%)",
+      "units": "cm^3",
+      "normalization": "Raw (ICV is itself the head-size reference). FreeSurfer eTIV runs ~4% higher than manually-traced ICV (illustrative FreeSurfer eTIV 1,566 +/- 158 mL). Enter the subject's own eTIV into normative models; ICV is largely fixed by young adulthood.",
+      "population": "Healthy 20yo male",
+      "source": "PMC7910325 (meta-analysis, age-20 male); independent corroboration MGH SynthSeg+ cohort PMC12315546; eTIV scale Eur Radiol Exp 2018 (PMC6143491)",
+      "confidence": "high"
+    },
+    {
+      "region": "Mean whole-brain cortical thickness",
+      "mean": "~2.5 (reported 2.49)",
+      "sd": "~0.1 mm (typical adult between-subject)",
+      "units": "mm",
+      "normalization": "Intrinsically size-normalized (no ICV correction needed). CAUTION: gadolinium inflates FreeSurfer cortical thickness ~+7%, and temporal-pole/entorhinal/parahippocampal regions show paradoxical thinning from surface errors \u2014 withhold or heavily caveat thickness on this post-contrast scan.",
+      "population": "Healthy adults, FreeSurfer",
+      "source": "PMC12172744 (FreeSurfer vs CAT12) consistent with classic ~2.5 mm literature; contrast caveat Pareto et al. 2022 (PMC9038813)",
+      "confidence": "high"
+    }
+  ],
+  "asd_adhd_effects": [
+    {
+      "condition": "ASD",
+      "region": "Nucleus accumbens",
+      "direction": "smaller in ASD",
+      "effect": "Cohen d = -0.13 (largest significant subcortical effect)",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD, Am J Psychiatry (PMID 29145754); N=1,571 ASD / 1,651 controls, ages 2-64, ICV-covaried"
+    },
+    {
+      "condition": "ASD",
+      "region": "Putamen",
+      "direction": "smaller in ASD",
+      "effect": "Cohen d = -0.10",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754); ICV/age/sex-adjusted"
+    },
+    {
+      "condition": "ASD",
+      "region": "Pallidum",
+      "direction": "smaller in ASD",
+      "effect": "Cohen d = -0.08 (fragile; not robustly replicated in cross-disorder follow-up)",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754)"
+    },
+    {
+      "condition": "ASD",
+      "region": "Amygdala",
+      "direction": "slightly smaller in ASD overall (lifespan-pooled); enlarged in early childhood, normalizing by adolescence",
+      "effect": "Cohen d = -0.08; ~97% distributional overlap",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754); youth enlargement Schumann et al. 2004"
+    },
+    {
+      "condition": "ASD",
+      "region": "Lateral ventricles",
+      "direction": "slightly larger in ASD",
+      "effect": "Cohen d = +0.11 (only structure enlarged; all subcortical GM smaller)",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754); corroborated brain-charting, Biol Psychiatry 2025 (PMID 39128574)"
+    },
+    {
+      "condition": "ASD",
+      "region": "Hippocampus",
+      "direction": "no significant group difference",
+      "effect": "null (NOT among structures reaching significance) \u2014 directly relevant: the subject's left hippocampal flag is NOT an ASD signature",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754)"
+    },
+    {
+      "condition": "ASD",
+      "region": "Caudate",
+      "direction": "no significant group difference",
+      "effect": "null",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754)"
+    },
+    {
+      "condition": "ASD",
+      "region": "Thalamus",
+      "direction": "no significant group difference",
+      "effect": "null",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754)"
+    },
+    {
+      "condition": "ASD",
+      "region": "Intracranial volume (ICV)",
+      "direction": "no validated ENIGMA case-control effect",
+      "effect": "The previously circulated 'd=+0.13 larger ICV in ASD' was REFUTED as a misattribution \u2014 that value was the accumbens subcortical d; van Rooij used ICV only as a covariate, not an outcome. Larger TOTAL BRAIN tissue (~3%, d~0.29-0.34) is reported in youth-overgrowth studies (e.g., Lee 2021, PMC7301552), not raw ICV.",
+      "source": "Verifier correction of van Rooij 2018; total-brain overgrowth Lee et al. 2021 (PMC7301552)"
+    },
+    {
+      "condition": "ASD",
+      "region": "Cortical thickness (frontal vs temporal/occipital)",
+      "direction": "thicker frontal, thinner temporal/occipital",
+      "effect": "thickness d ~ -0.21 to +0.20; frontal thickening especially in adult ASD; NO group difference in cortical surface area",
+      "source": "van Rooij et al. 2018 (PMID 29145754); cross-disorder Boedhoe et al. 2020, Am J Psychiatry"
+    },
+    {
+      "condition": "ASD",
+      "region": "Overall magnitude",
+      "direction": "all effects small, heterogeneous, NOT individually diagnostic",
+      "effect": "|d| ~ 0.08-0.21; near-complete control overlap; detectable only in large cohorts",
+      "source": "van Rooij et al. 2018, ENIGMA-ASD (PMID 29145754)"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Amygdala",
+      "direction": "smaller in ADHD (largest subcortical effect)",
+      "effect": "Cohen d = -0.19 (95% CI -0.26 to -0.11), full lifespan mega-analysis; ABSENT/non-significant in adults >21y",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD, Lancet Psychiatry (PMID 28219628); N=1,713 ADHD / 1,529 controls, ages 4-63"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Nucleus accumbens",
+      "direction": "smaller in ADHD",
+      "effect": "Cohen d = -0.15 (95% CI -0.22 to -0.08); driven by children; non-significant in adults",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD (PMID 28219628)"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Putamen",
+      "direction": "smaller in ADHD",
+      "effect": "Cohen d = -0.14 (95% CI -0.21 to -0.07); children d=-0.18, adults non-significant",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD (PMID 28219628)"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Caudate",
+      "direction": "smaller in ADHD",
+      "effect": "Cohen d = -0.11 (95% CI -0.18 to -0.05; original report of -0.18 to -0.03 was hippocampus CI); adults non-significant",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD (PMID 28219628), Table 2"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Hippocampus",
+      "direction": "smaller in ADHD (mega-analysis only)",
+      "effect": "Cohen d = -0.11 (95% CI -0.18 to -0.03); NOT significant in the parallel meta-analysis; highest cross-sample heterogeneity; effect carried by adolescents (15-21y, d=-0.24) and ABSENT/reversed in adults >21y (d=+0.06, NS)",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD (PMID 28219628), Tables 2 & 4"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Intracranial / total brain volume",
+      "direction": "smaller in ADHD (smallest significant effect)",
+      "effect": "Cohen d = -0.10 full sample; children d=-0.14; non-significant in adults",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD (PMID 28219628)"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Pallidum",
+      "direction": "no significant group difference",
+      "effect": "Cohen d = -0.00 (95% CI -0.07 to +0.07), p=0.95",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD (PMID 28219628), Table 2"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Thalamus",
+      "direction": "no significant group difference",
+      "effect": "null (children d=0.01, adults d=-0.07, both NS)",
+      "source": "Hoogman et al. 2017, ENIGMA-ADHD (PMID 28219628)"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Total cortical surface area",
+      "direction": "smaller in ADHD (children); frontal/cingulate/temporal regional reductions",
+      "effect": "Cohen d = -0.21 (children); NO significant cortical differences in adolescents or adults",
+      "source": "Hoogman et al. 2019, ENIGMA-ADHD cortex, Am J Psychiatry 176(7):531-542"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Cortical thickness (fusiform, temporal pole)",
+      "direction": "thinner in children with ADHD",
+      "effect": "small regional reductions, consistent with surface-area pattern; absent in adults",
+      "source": "Hoogman et al. 2019, ENIGMA-ADHD cortex"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Age dependence (KEY for a 20yo)",
+      "direction": "effects largest in childhood, attenuate in adolescence, ABSENT in adults >21y",
+      "effect": "At age 20 the subject sits at the boundary where group-level ADHD structural effects have essentially vanished; absence of detectable individual difference is expected and uninformative",
+      "source": "Hoogman et al. 2017 (PMID 28219628), Table 4; Hoogman et al. 2019"
+    },
+    {
+      "condition": "ADHD",
+      "region": "Overall / single-subject",
+      "direction": "no validated single-subject structural biomarker",
+      "effect": "all significant |d| 0.10-0.21 (small), large case-control overlap; cannot diagnose an individual",
+      "source": "Hoogman et al. 2017 & 2019, ENIGMA-ADHD consensus"
+    }
+  ],
+  "ihi_summary": "Incomplete hippocampal inversion (IHI), also called hippocampal malrotation, is a COMMON, BENIGN developmental variant of hippocampal shape and position \u2014 not a lesion or an acquired pathology. During normal development the hippocampus \"rolls in\" (inverts) to its mature horizontal, flattened shape; in IHI this inversion is incomplete, leaving the hippocampus rounded, more vertically oriented, and positioned more medially, often with a deep/vertical collateral sulcus and a low-lying hippocampal body.\n\nPREVALENCE & LEFT PREDOMINANCE: IHI is strongly left-predominant. In the large IMAGEN young-healthy cohort (n=2,008), total IHI prevalence was 17.1% left vs 6.5% right (left >> right, p<10^-28); isolated unilateral-left ~10.8%, bilateral ~4.0%, isolated right rare (~1.9%). Across cohorts, figures converge on roughly 15-20% (up to ~25-30% with looser thresholds) on the left and ~4-9% on the right, ~20-25% any IHI. There is no meaningful sex difference. So an isolated LEFT IHI \u2014 exactly what was reported here \u2014 is present in roughly 1 in 5-6 healthy people and is the single most common pattern; in an otherwise normal scan it is most likely an incidental normal variant.\n\nRELATION TO VOLUME: Critically, in HEALTHY carriers IHI is NOT associated with reduced TOTAL hippocampal volume. Studies (Roeske et al. 2018) find no significant relationship between IHI and whole-hippocampus volume in controls; effects are confined to SHAPE and to specific subfields (notably CA1). The volume reductions and exaggerated right>larger-than-left asymmetry sometimes attributed to IHI are seen mainly in DISEASE cohorts (e.g., schizophrenia, Roeske et al. 2021), not in healthy carriers. Therefore, in this subject, the left IHI by itself should NOT be expected to lower left hippocampal volume; a left volume within normal limits is fully expected, and a mild measured L<R difference would be normal anyway (normal asymmetry is right slightly larger than left, Hedges g~0.24, a ~2-3% effect).\n\nCLINICAL SIGNIFICANCE: IHI is regarded as the end of the normal phenotypic spectrum. It is, however, enriched in temporal-lobe epilepsy / hippocampal sclerosis, schizophrenia, and 22q11.2 deletion, so it is worth reporting descriptively and correlating with clinical history \u2014 but population base rates mean an isolated finding is far more likely incidental than pathological, and it cannot be converted into an individual probability of disease.\n\nRELATION TO ASD/ADHD: There is no established specific association between IHI and either ASD or ADHD. ENIGMA found NO group-level hippocampal volume difference in ASD, and in ADHD any hippocampal effect is tiny, mega-analysis-only, and absent in adults. So the left IHI should be attributed to the normal-variant + segmentation/contrast effects, NOT read as an ASD or ADHD signature.\n\nSEGMENTATION CAVEAT (most important for this report): The round, verticalized, medially-placed shape and deep collateral sulcus of an IHI hippocampus systematically DEGRADE automated FreeSurfer/FastSurfer hippocampal (and adjacent amygdala) segmentation and can produce spurious left-sided volume or asymmetry readings (one clinical FreeSurfer series found ~12% of hippocampal segmentations had clinically significant errors, with anatomic deformations a key cause). Visual QC of the LEFT medial-temporal segmentation is mandatory before reporting its volume, and any left hippocampal/amygdala z-score or L-R asymmetry index must be treated cautiously \u2014 a low left value should be assumed to reflect segmentation struggling with the variant (plus post-contrast bias) until proven otherwise by manual inspection, not interpreted as atrophy.",
+  "methodology_caveats": [
+    "GADOLINIUM IS THE DOMINANT CONFOUND. This is a POST-contrast 3D SPGR T1, but essentially all normative databases (Potvin, ENIGMA, Bethlehem brain charts, UK Biobank) were built on NON-contrast T1. The only direct FreeSurfer pre/post-gadolinium study (Pareto et al. 2022, PMC9038813, n=22) found post-contrast systematically INFLATES total gray matter +3.1%, deep gray +6.3%, thalamus +12.5% (right) to +17.4% (left), and mean cortical thickness ~+7%, while DEFLATING white matter -1.7%; temporal-pole/entorhinal/parahippocampal regions showed paradoxical thinning from surface-reconstruction errors. The authors state pre- and post-contrast values 'should not be compared directly.' These structure-specific biases (several % to ~17%) are NOT removable by simple TIV scaling. The thalamus, deep gray, and cortical-thickness numbers in particular should be withheld or heavily caveated; if a non-contrast T1 exists, prefer it.",
+    "EFFECT SIZES OF THE DIAGNOSES ARE TINY relative to these biases and NOT diagnostic at the individual level. ASD subcortical effects are |d|~0.08-0.13; ADHD |d|~0.10-0.19. A d~0.1-0.2 shift is a few percent of volume \u2014 far smaller than the gadolinium artifact \u2014 so even a perfect measurement could not resolve an ASD/ADHD signal in one person, and contrast bias can masquerade as or mask such a shift. Distributions overlap ~95-97%; there is NO validated single-subject structural biomarker for either ASD or ADHD.",
+    "AGE MATTERS: at 20, ADHD group effects have essentially vanished. ENIGMA-ADHD found case-control subcortical differences are largest in children (<15y), partial in adolescence, and ABSENT/non-significant in adults (>21y). The subject sits at this boundary, so the absence of detectable individual differences is expected and uninformative.",
+    "MALROTATED LEFT HIPPOCAMPUS (IHI) degrades automated segmentation. IHI does not by itself reduce whole-hippocampal volume but distorts shape and is a known cause of FreeSurfer/FastSurfer segmentation failure (~12% clinically significant error rate in one series). Visual QC of the left hippocampal/amygdala label is MANDATORY; treat left-medial-temporal volumes and L-R asymmetry indices cautiously, and do not read a low left hippocampus as atrophy without manual review.",
+    "METHOD/VERSION CONSISTENCY IS NON-NEGOTIABLE. The same software/version/atlas must generate both the normative distribution and the patient value. Across methods, mean hippocampal volume estimates spanned ~3,652 to ~8,766 mm^3 (~140% spread; NeuroImage Clinical 2021, PMC8552517), and cross-method z-score agreement is poor for small structures (hippocampus ICC-z ~0.56-0.81; amygdala, pallidum). FreeSurfer 5.3 (the Potvin norms) is NOT numerically interchangeable with FreeSurfer 6/7. FastSurfer is highly reliable and near-interchangeable with FreeSurfer (Henschel 2020: subcortical Dice ~0.89, test-retest ICC ~0.99 > FreeSurfer 0.97) but NOT bit-identical \u2014 small systematic offsets exist. Ideally benchmark FastSurfer output against a FastSurfer-derived norm, or confirm interchangeability before comparing to the FreeSurfer-derived Potvin/ENIGMA references.",
+    "1.5T vs 3T. This scan is 1.5T while many modern norms skew 3T. Global cortical thickness is largely field-independent, but regional thickness and deep-gray volumes differ systematically. The Potvin calculator is preferred here precisely because it models field strength AND scanner manufacturer as covariates, so it can be evaluated at this subject's exact GE/1.5T profile. Note ~0.9mm SPGR at 1.5T has lower SNR/CNR than 1mm MPRAGE at 3T, and SPGR gray-white contrast differs from MPRAGE.",
+    "HOW TO EXPRESS A SINGLE SUBJECT vs NORMS. Report z = (subject - normative_mean)/normative_SD and the corresponding percentile, ALWAYS stratified by sex (male) and age (~20) and ALWAYS ICV/eTIV-corrected. Run the subject's OWN eTIV through the Potvin model (it conditions on eTIV as a covariate, not as a divisor); do not use the population-mean-eTIV predictions as fixed cutoffs. For head-size correction, the residual/regression method is preferred over the simple proportion (volume/ICV) method, which over-corrects. Use the Potvin Crawford-Garthwaite single-case statistic (which accounts for finite normative N) rather than a naive z.",
+    "RMSE != population SD. The Potvin 'SD' values are model RESIDUAL standard errors (prediction error), used for the single-case z. They bundle measurement, scanner, and segmentation variance, and are large relative to means (~10-12%), so a structure must deviate substantially (roughly >1.96 x RMSE) before it is statistically abnormal; mild deviations are within normal scatter.",
+    "PRECISION / SINGLE-SCAN limits. One time point, one scan \u2014 no test-retest, no precision estimate. Small z-score shifts (e.g., -0.5 vs -0.4) are within measurement noise and must not be over-read. A single near-threshold z can flip on noise alone; require bilateral/regional consistency plus visual QC, and never rest a clinical read on one region's z.",
+    "OUT-OF-DISTRIBUTION FRAMING. A clinical 1.5T post-gadolinium 0.9mm GE scan is formally out-of-distribution for research norms (Bethlehem brain charts require ComBat-style site harmonization and were built on non-contrast research scans). Match sex, age, and (where possible) ancestry \u2014 norms skew European/North American. Frame the entire comparison as DESCRIPTIVE/EXPLORATORY, not diagnostic, and state explicitly that volumetry cannot confirm or exclude ASD or ADHD."
+  ],
+  "narrative_markdown": "## Normative / Control Reference and Literature Context\n\n### Purpose and framing\nThis section establishes the **healthy young-adult-male reference** against which this subject's FastSurfer/FreeSurfer-style volumetry should be read, and the **published literature context** for his diagnoses (ASD, ADHD) and his radiology flag (incomplete hippocampal inversion, IHI, of the left hippocampus). Throughout, the comparison is intended as **descriptive and exploratory, not diagnostic**. The scan is a clinical 1.5T GE Signa Excite 3D SPGR, **post-gadolinium**, ~0.9 mm \u2014 a profile that departs materially from the non-contrast 3T 1 mm research scans on which nearly all norms are built, so absolute volumes carry added uncertainty.\n\n### Best-matched normative reference\nThe single best-fitting normative model is **Potvin et al. 2016** (*NeuroImage* 137:9\u201320; data article PMC5094268), built from **2,790 healthy adults aged 18\u201394** segmented with FreeSurfer 5.3 aseg across GE/Siemens/Philips scanners at 1.5T and 3T. Uniquely, it models **age, sex, eTIV, scanner manufacturer, and field strength**, so it can be evaluated at this subject's *exact* covariate profile (20-year-old male, GE, 1.5T). The predicted per-hemisphere volumes in the norms table are **model-predicted expected values** for that profile at population-mean eTIV \u2014 exactly what is wanted for a single clinical scan \u2014 with each model's RMSE used as the residual SD for a single-case z-score (z = (observed \u2212 predicted)/RMSE, ideally via the Crawford\u2013Garthwaite statistic). **The subject's own eTIV must be entered into the calculator** for an individualized expectation; eTIV is a covariate, not a divisor.\n\nGlobal volumes (total brain, GM, WM, ICV, cortical thickness) are anchored to a 9,473-adult cross-sectional meta-analysis (PMC7910325) read at age 20 by sex, with the important verified correction that those values are **ICV-normalized, not raw**, and that the WM figure is a cross-sex aggregate. For absolute young-adult anchoring, brain parenchymal volume is closer to **~1,250\u20131,300 cm\u00b3** in males (synthetic-MRI cohort), and **eTIV ~1,533 cm\u00b3 (SD ~120\u2013160)**. Developmentally, a 20-year-old is **past** the gray-matter (~6 yr), total-cerebrum (~12.5 yr) and subcortical-GM (~14.5 yr) peaks but **before** the white-matter peak (~28.7 yr), so WM is still rising and ventricles are near their lifespan low.\n\n### ASD and ADHD: real at the group level, invisible at the individual level\nThe largest consortium analyses \u2014 **ENIGMA-ASD** (van Rooij et al. 2018, N=1,571 vs 1,651) and **ENIGMA-ADHD** (Hoogman et al. 2017, N=1,713 vs 1,529; 2019 cortex) \u2014 find **uniformly small** effects:\n\n- **ASD:** slightly smaller nucleus accumbens (d=\u22120.13), putamen (\u22120.10), pallidum (\u22120.08), amygdala (\u22120.08); slightly larger lateral ventricles (+0.11); thicker frontal / thinner temporal-occipital cortex; **no group difference in hippocampus, caudate, or thalamus**. The previously circulated \"larger ICV in ASD, d=+0.13\" was **refuted** as a misattribution (that number was the accumbens subcortical d; ICV was only a covariate).\n- **ADHD:** smaller amygdala (\u22120.19), accumbens (\u22120.15), putamen (\u22120.14), caudate (\u22120.11), hippocampus (\u22120.11, mega-analysis only and not replicated in the meta-analysis), ICV (\u22120.10); pallidum and thalamus null. Critically, these effects are **largest in childhood and essentially ABSENT in adults >21 y**.\n\nThese |d| \u2248 0.1\u20130.2 effects correspond to a few percent of volume with ~95\u201397% case-control overlap. They are **not diagnostic at the individual level**, cannot confirm or exclude either diagnosis, and \u2014 at age 20, with ADHD effects already vanished \u2014 are smaller than the measurement and contrast-related biases affecting this scan. (For context, the sex difference in global brain size, also large at the population level, is a within-sample **Cohen d ~1.2\u20131.5**, not the inflated ~3.4 sometimes quoted.)\n\n### The left malrotated hippocampus (IHI)\nThe reported left IHI is a **common benign developmental variant** \u2014 ~17% left vs ~6.5% right in healthy young people, strongly left-predominant, no sex difference. In **healthy carriers it does NOT reduce total hippocampal volume** (effects are confined to shape and the CA1 subfield); volume reductions and exaggerated asymmetry linked to IHI appear mainly in disease cohorts (schizophrenia), not healthy carriers. There is no specific ASD/ADHD association. Its main practical consequence is that the rounded, verticalized, medially-placed shape **systematically degrades automated hippocampal/amygdala segmentation**, so the left medial-temporal volumes and any L-R asymmetry require **mandatory visual QC** and should not be read as atrophy without manual review.\n\n### Bottom line for interpretation\nCompare the subject's volumes **sex- and age-matched, ICV-corrected, and pipeline/version-matched** (FastSurfer-to-FastSurfer where possible; FreeSurfer 5.3 \u2260 6/7). Treat thalamus, deep gray, and cortical thickness as **unreliable on this post-gadolinium scan** (gadolinium inflates them up to ~+17%). Read the left hippocampus cautiously given the IHI variant. Report z-scores and percentiles with explicit caveats, frame everything as exploratory, and state plainly that volumetry **cannot diagnose ASD or ADHD**."
+}

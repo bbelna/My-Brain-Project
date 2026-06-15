@@ -1,0 +1,219 @@
+[
+  {
+    "region": "caudalanteriorcingulate",
+    "lobe": "cingulate",
+    "L_cm3": 3.24,
+    "R_cm3": 1.75,
+    "asym_pct": 59.8
+  },
+  {
+    "region": "caudalmiddlefrontal",
+    "lobe": "frontal",
+    "L_cm3": 9.31,
+    "R_cm3": 7.87,
+    "asym_pct": 16.8
+  },
+  {
+    "region": "cuneus",
+    "lobe": "occipital",
+    "L_cm3": 4.39,
+    "R_cm3": 3.65,
+    "asym_pct": 18.3
+  },
+  {
+    "region": "entorhinal",
+    "lobe": "temporal",
+    "L_cm3": 0.94,
+    "R_cm3": 0.96,
+    "asym_pct": -1.8
+  },
+  {
+    "region": "fusiform",
+    "lobe": "temporal",
+    "L_cm3": 6.49,
+    "R_cm3": 6.7,
+    "asym_pct": -3.2
+  },
+  {
+    "region": "inferiorparietal",
+    "lobe": "parietal",
+    "L_cm3": 14.06,
+    "R_cm3": 14.32,
+    "asym_pct": -1.8
+  },
+  {
+    "region": "inferiortemporal",
+    "lobe": "temporal",
+    "L_cm3": 9.06,
+    "R_cm3": 9.59,
+    "asym_pct": -5.7
+  },
+  {
+    "region": "isthmuscingulate",
+    "lobe": "cingulate",
+    "L_cm3": 2.51,
+    "R_cm3": 2.34,
+    "asym_pct": 6.9
+  },
+  {
+    "region": "lateraloccipital",
+    "lobe": "occipital",
+    "L_cm3": 13.52,
+    "R_cm3": 11.34,
+    "asym_pct": 17.5
+  },
+  {
+    "region": "lateralorbitofrontal",
+    "lobe": "frontal",
+    "L_cm3": 8.32,
+    "R_cm3": 8.54,
+    "asym_pct": -2.6
+  },
+  {
+    "region": "lingual",
+    "lobe": "occipital",
+    "L_cm3": 7.3,
+    "R_cm3": 7.94,
+    "asym_pct": -8.5
+  },
+  {
+    "region": "medialorbitofrontal",
+    "lobe": "frontal",
+    "L_cm3": 4.15,
+    "R_cm3": 3.87,
+    "asym_pct": 7.0
+  },
+  {
+    "region": "middletemporal",
+    "lobe": "temporal",
+    "L_cm3": 14.85,
+    "R_cm3": 12.5,
+    "asym_pct": 17.2
+  },
+  {
+    "region": "parahippocampal",
+    "lobe": "temporal",
+    "L_cm3": 1.73,
+    "R_cm3": 1.94,
+    "asym_pct": -11.3
+  },
+  {
+    "region": "paracentral",
+    "lobe": "frontal",
+    "L_cm3": 3.96,
+    "R_cm3": 4.45,
+    "asym_pct": -11.7
+  },
+  {
+    "region": "parsopercularis",
+    "lobe": "frontal",
+    "L_cm3": 4.48,
+    "R_cm3": 3.88,
+    "asym_pct": 14.4
+  },
+  {
+    "region": "parsorbitalis",
+    "lobe": "frontal",
+    "L_cm3": 2.11,
+    "R_cm3": 1.92,
+    "asym_pct": 9.4
+  },
+  {
+    "region": "parstriangularis",
+    "lobe": "frontal",
+    "L_cm3": 4.71,
+    "R_cm3": 4.52,
+    "asym_pct": 4.1
+  },
+  {
+    "region": "pericalcarine",
+    "lobe": "occipital",
+    "L_cm3": 1.62,
+    "R_cm3": 2.48,
+    "asym_pct": -42.1
+  },
+  {
+    "region": "postcentral",
+    "lobe": "parietal",
+    "L_cm3": 13.44,
+    "R_cm3": 12.02,
+    "asym_pct": 11.2
+  },
+  {
+    "region": "posteriorcingulate",
+    "lobe": "cingulate",
+    "L_cm3": 2.91,
+    "R_cm3": 2.73,
+    "asym_pct": 6.3
+  },
+  {
+    "region": "precentral",
+    "lobe": "frontal",
+    "L_cm3": 15.37,
+    "R_cm3": 14.71,
+    "asym_pct": 4.3
+  },
+  {
+    "region": "precuneus",
+    "lobe": "parietal",
+    "L_cm3": 9.1,
+    "R_cm3": 10.63,
+    "asym_pct": -15.5
+  },
+  {
+    "region": "rostralanteriorcingulate",
+    "lobe": "cingulate",
+    "L_cm3": 3.47,
+    "R_cm3": 1.98,
+    "asym_pct": 54.6
+  },
+  {
+    "region": "rostralmiddlefrontal",
+    "lobe": "frontal",
+    "L_cm3": 14.47,
+    "R_cm3": 12.99,
+    "asym_pct": 10.8
+  },
+  {
+    "region": "superiorfrontal",
+    "lobe": "frontal",
+    "L_cm3": 30.13,
+    "R_cm3": 33.29,
+    "asym_pct": -10.0
+  },
+  {
+    "region": "superiorparietal",
+    "lobe": "parietal",
+    "L_cm3": 11.23,
+    "R_cm3": 13.0,
+    "asym_pct": -14.6
+  },
+  {
+    "region": "superiortemporal",
+    "lobe": "temporal",
+    "L_cm3": 16.82,
+    "R_cm3": 14.71,
+    "asym_pct": 13.4
+  },
+  {
+    "region": "supramarginal",
+    "lobe": "parietal",
+    "L_cm3": 12.5,
+    "R_cm3": 9.47,
+    "asym_pct": 27.6
+  },
+  {
+    "region": "transversetemporal",
+    "lobe": "temporal",
+    "L_cm3": 1.35,
+    "R_cm3": 1.19,
+    "asym_pct": 12.0
+  },
+  {
+    "region": "insula",
+    "lobe": "insula",
+    "L_cm3": 6.05,
+    "R_cm3": 5.76,
+    "asym_pct": 4.9
+  }
+]

@@ -1,0 +1,39 @@
+running DiReCT (kelly_kapowski)...
+
+Mean cortical thickness (whole): 1.86 mm  (typical ~2.4-2.6 mm; +~7% gadolinium bias)
+
+region                      L(mm)  R(mm)   asym%
+--------------------------------------------------
+caudalanteriorcingulate      1.93   1.25   +43.0
+middletemporal               2.19   1.62   +30.0
+medialorbitofrontal          1.76   2.21   -22.7
+parsopercularis              2.16   1.73   +22.3
+precuneus                    1.57   1.95   -22.1
+inferiorparietal             1.75   1.41   +21.7
+supramarginal                2.11   1.71   +20.9
+lateraloccipital             1.61   1.35   +17.8
+parsorbitalis                1.89   1.63   +14.9
+cuneus                       1.28   1.12   +13.2
+postcentral                  1.61   1.43   +12.0
+rostralmiddlefrontal         2.18   1.95   +11.2
+parstriangularis             2.06   1.85   +10.7
+inferiortemporal             1.79   1.61   +10.2
+rostralanteriorcingulate     1.89   1.74    +8.5
+pericalcarine                1.06   1.14    -7.4
+transversetemporal           2.09   2.23    -6.6
+fusiform                     1.37   1.46    -6.6
+superiortemporal             2.09   1.97    +6.0
+paracentral                  1.98   2.08    -4.9
+lingual                      1.48   1.41    +4.8
+parahippocampal              1.03   0.99    +4.8
+caudalmiddlefrontal          2.13   2.04    +4.6
+insula                       2.85   2.73    +4.2
+entorhinal                   1.37   1.42    -3.6
+posteriorcingulate           1.53   1.50    +2.4
+superiorfrontal              2.29   2.24    +2.2
+isthmuscingulate             1.56   1.58    -1.6
+superiorparietal             1.55   1.52    +1.5
+lateralorbitofrontal         2.03   2.05    -1.1
+precentral                   2.06   2.06    +0.1
+
+saved results/thickness_asymmetry.json + results/cortical_thickness.nii.gz

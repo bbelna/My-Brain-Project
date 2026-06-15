@@ -1,0 +1,88 @@
+{
+  "volumes_mm3": {
+    "Left-Cerebral-White-Matter": 266609.1,
+    "Left-Cerebral-Cortex": 253557.6,
+    "Left-Lateral-Ventricle": 8382.6,
+    "Left-Inf-Lat-Vent": 217.8,
+    "Left-Cerebellum-WM": 12467.4,
+    "Left-Cerebellum-Cortex": 62786.1,
+    "Left-Thalamus": 9856.8,
+    "Left-Caudate": 4122.2,
+    "Left-Putamen": 5808.4,
+    "Left-Pallidum": 2296.4,
+    "3rd-Ventricle": 1338.0,
+    "4th-Ventricle": 1898.2,
+    "Brain-Stem": 21943.4,
+    "Left-Hippocampus": 4183.2,
+    "Left-Amygdala": 1068.1,
+    "CSF": 1054.0,
+    "Left-Accumbens-area": 650.0,
+    "Left-VentralDC": 4622.6,
+    "Left-choroid-plexus": 237.4,
+    "Right-Cerebral-White-Matter": 262575.7,
+    "Right-Cerebral-Cortex": 243046.7,
+    "Right-Lateral-Ventricle": 4331.7,
+    "Right-Inf-Lat-Vent": 171.5,
+    "Right-Cerebellum-WM": 12113.0,
+    "Right-Cerebellum-Cortex": 61154.2,
+    "Right-Thalamus": 8802.8,
+    "Right-Caudate": 3919.8,
+    "Right-Putamen": 5868.7,
+    "Right-Pallidum": 2315.6,
+    "Right-Hippocampus": 4416.1,
+    "Right-Amygdala": 1600.8,
+    "Right-Accumbens-area": 557.7,
+    "Right-VentralDC": 4595.9,
+    "Right-choroid-plexus": 291.5,
+    "77": 1904.7
+  },
+  "asymmetry": {
+    "Hippocampus": {
+      "L": 4183.2,
+      "R": 4416.1,
+      "AI_pct": -5.42
+    },
+    "Amygdala": {
+      "L": 1068.1,
+      "R": 1600.8,
+      "AI_pct": -39.92
+    },
+    "Caudate": {
+      "L": 4122.2,
+      "R": 3919.8,
+      "AI_pct": 5.03
+    },
+    "Putamen": {
+      "L": 5808.4,
+      "R": 5868.7,
+      "AI_pct": -1.03
+    },
+    "Pallidum": {
+      "L": 2296.4,
+      "R": 2315.6,
+      "AI_pct": -0.83
+    },
+    "Thalamus": {
+      "L": 9856.8,
+      "R": 8802.8,
+      "AI_pct": 11.3
+    },
+    "Accumbens-area": {
+      "L": 650.0,
+      "R": 557.7,
+      "AI_pct": 15.28
+    },
+    "Lateral-Ventricle": {
+      "L": 8382.6,
+      "R": 4331.7,
+      "AI_pct": 63.72
+    }
+  },
+  "global": {
+    "brainseg_cm3": 1260.938250579046,
+    "gm_cm3": 676.0111194627967,
+    "wm_cm3": 553.7652397083015,
+    "vent_cm3": 16.33983316520287
+  },
+  "voxel_mm3": 0.3429999824762347
+}

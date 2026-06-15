@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "source": "Potvin et al. 2016, NeuroImage / HBM — normative FreeSurfer 5.3 aseg model; predictions for 20yo MALE, GE scanner, 1.5T, at population-mean eTIV = 1,521,907 mm^3.",
+    "sd_meaning": "RMSE (model residual standard error) used as SD for single-case z = (observed - predicted)/RMSE.",
+    "population_mean_eTIV_mm3": 1521907,
+    "pipeline_for_comparison": "FastSurfer (near-interchangeable with FreeSurfer 5.3); do NOT compare ANTs/SynthSeg absolute volumes to these.",
+    "caveats": [
+      "Post-gadolinium scan: thalamus (+12-17%), deep gray (+6%), cortical thickness (+7%) inflated; WM deflated (-2%). Thalamus and thickness withheld/caveated.",
+      "Norms are at population-mean eTIV; if subject eTIV deviates strongly, predictions should be eTIV-adjusted.",
+      "Left IHI degrades segmentation — visual QC of left hippocampus mandatory before reading any low value as atrophy.",
+      "Descriptive/exploratory only; cannot diagnose ASD or ADHD."
+    ]
+  },
+  "Left-Hippocampus":      {"mean": 4115, "sd": 383, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Right-Hippocampus":     {"mean": 4118, "sd": 379, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Left-Amygdala":         {"mean": 1551, "sd": 192, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Right-Amygdala":        {"mean": 1638, "sd": 214, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Left-Caudate":          {"mean": 3900, "sd": 427, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Right-Caudate":         {"mean": 3966, "sd": 469, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Left-Putamen":          {"mean": 6278, "sd": 664, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3 (note model L>R)"},
+  "Right-Putamen":         {"mean": 6027, "sd": 605, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Left-Pallidum":         {"mean": 1741, "sd": 233, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3 (model L<R; do not lean on pallidum asym)"},
+  "Right-Pallidum":        {"mean": 1756, "sd": 200, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3"},
+  "Left-Thalamus":         {"mean": 7974, "sd": 766, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3", "WITHHOLD": "gadolinium inflates left thalamus ~+17.4% — unreliable"},
+  "Right-Thalamus":        {"mean": 7498, "sd": 581, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3", "WITHHOLD": "gadolinium inflates right thalamus ~+12.5% — unreliable"},
+  "Left-Accumbens-area":   {"mean": 673,  "sd": 129, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3 (least reliable aseg)"},
+  "Right-Accumbens-area":  {"mean": 652,  "sd": 114, "units": "mm^3", "normalization": "raw", "source": "Potvin2016 FS5.3 (least reliable aseg)"},
+  "Left-Lateral-Ventricle":  {"mean": 6366, "sd": null, "band_p5_p95": [4100, 9885], "units": "mm^3", "normalization": "raw (log-skewed)", "source": "Potvin2016 FS5.3 — use asymmetric band, not +/-SD"},
+  "Right-Lateral-Ventricle": {"mean": 4912, "sd": null, "band_p5_p95": [3150, 7650], "units": "mm^3", "normalization": "raw (log-skewed)", "source": "Potvin2016 FS5.3 — use asymmetric band, not +/-SD"}
+}

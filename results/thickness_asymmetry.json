@@ -1,0 +1,188 @@
+[
+  {
+    "region": "caudalanteriorcingulate",
+    "L_mm": 1.93,
+    "R_mm": 1.25,
+    "asym_pct": 43.0
+  },
+  {
+    "region": "caudalmiddlefrontal",
+    "L_mm": 2.13,
+    "R_mm": 2.04,
+    "asym_pct": 4.6
+  },
+  {
+    "region": "cuneus",
+    "L_mm": 1.28,
+    "R_mm": 1.12,
+    "asym_pct": 13.2
+  },
+  {
+    "region": "entorhinal",
+    "L_mm": 1.37,
+    "R_mm": 1.42,
+    "asym_pct": -3.6
+  },
+  {
+    "region": "fusiform",
+    "L_mm": 1.37,
+    "R_mm": 1.46,
+    "asym_pct": -6.6
+  },
+  {
+    "region": "inferiorparietal",
+    "L_mm": 1.75,
+    "R_mm": 1.41,
+    "asym_pct": 21.7
+  },
+  {
+    "region": "inferiortemporal",
+    "L_mm": 1.79,
+    "R_mm": 1.61,
+    "asym_pct": 10.2
+  },
+  {
+    "region": "isthmuscingulate",
+    "L_mm": 1.56,
+    "R_mm": 1.58,
+    "asym_pct": -1.6
+  },
+  {
+    "region": "lateraloccipital",
+    "L_mm": 1.61,
+    "R_mm": 1.35,
+    "asym_pct": 17.8
+  },
+  {
+    "region": "lateralorbitofrontal",
+    "L_mm": 2.03,
+    "R_mm": 2.05,
+    "asym_pct": -1.1
+  },
+  {
+    "region": "lingual",
+    "L_mm": 1.48,
+    "R_mm": 1.41,
+    "asym_pct": 4.8
+  },
+  {
+    "region": "medialorbitofrontal",
+    "L_mm": 1.76,
+    "R_mm": 2.21,
+    "asym_pct": -22.7
+  },
+  {
+    "region": "middletemporal",
+    "L_mm": 2.19,
+    "R_mm": 1.62,
+    "asym_pct": 30.0
+  },
+  {
+    "region": "parahippocampal",
+    "L_mm": 1.03,
+    "R_mm": 0.99,
+    "asym_pct": 4.8
+  },
+  {
+    "region": "paracentral",
+    "L_mm": 1.98,
+    "R_mm": 2.08,
+    "asym_pct": -4.9
+  },
+  {
+    "region": "parsopercularis",
+    "L_mm": 2.16,
+    "R_mm": 1.73,
+    "asym_pct": 22.3
+  },
+  {
+    "region": "parsorbitalis",
+    "L_mm": 1.89,
+    "R_mm": 1.63,
+    "asym_pct": 14.9
+  },
+  {
+    "region": "parstriangularis",
+    "L_mm": 2.06,
+    "R_mm": 1.85,
+    "asym_pct": 10.7
+  },
+  {
+    "region": "pericalcarine",
+    "L_mm": 1.06,
+    "R_mm": 1.14,
+    "asym_pct": -7.4
+  },
+  {
+    "region": "postcentral",
+    "L_mm": 1.61,
+    "R_mm": 1.43,
+    "asym_pct": 12.0
+  },
+  {
+    "region": "posteriorcingulate",
+    "L_mm": 1.53,
+    "R_mm": 1.5,
+    "asym_pct": 2.4
+  },
+  {
+    "region": "precentral",
+    "L_mm": 2.06,
+    "R_mm": 2.06,
+    "asym_pct": 0.1
+  },
+  {
+    "region": "precuneus",
+    "L_mm": 1.57,
+    "R_mm": 1.95,
+    "asym_pct": -22.1
+  },
+  {
+    "region": "rostralanteriorcingulate",
+    "L_mm": 1.89,
+    "R_mm": 1.74,
+    "asym_pct": 8.5
+  },
+  {
+    "region": "rostralmiddlefrontal",
+    "L_mm": 2.18,
+    "R_mm": 1.95,
+    "asym_pct": 11.2
+  },
+  {
+    "region": "superiorfrontal",
+    "L_mm": 2.29,
+    "R_mm": 2.24,
+    "asym_pct": 2.2
+  },
+  {
+    "region": "superiorparietal",
+    "L_mm": 1.55,
+    "R_mm": 1.52,
+    "asym_pct": 1.5
+  },
+  {
+    "region": "superiortemporal",
+    "L_mm": 2.09,
+    "R_mm": 1.97,
+    "asym_pct": 6.0
+  },
+  {
+    "region": "supramarginal",
+    "L_mm": 2.11,
+    "R_mm": 1.71,
+    "asym_pct": 20.9
+  },
+  {
+    "region": "transversetemporal",
+    "L_mm": 2.09,
+    "R_mm": 2.23,
+    "asym_pct": -6.6
+  },
+  {
+    "region": "insula",
+    "L_mm": 2.85,
+    "R_mm": 2.73,
+    "asym_pct": 4.2
+  }
+]
