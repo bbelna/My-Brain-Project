@@ -1,0 +1,15 @@
+{
+	"Modality": "MR",
+	"InstitutionName": "ADH Deland",
+	"InstitutionalDepartmentName": "DEFAULT",
+	"StationName": "GEMRHDMR",
+	"PatientPosition": "HFS",
+	"SoftwareVersions": "V1.0",
+	"SeriesDescription": "MR BRAIN W/WO CONT",
+	"ProtocolName": "MR BRAIN W/WO CONT",
+	"ImageType": ["ORIGINAL", "SECONDARY"],
+	"SeriesNumber": 999999999,
+	"AcquisitionTime": "18:00:0.000000",
+	"ConversionSoftware": "dcm2niix",
+	"ConversionSoftwareVersion": "v1.0.20220720"
+}
